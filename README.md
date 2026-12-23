@@ -31,7 +31,7 @@ sudo mknod /dev/bar_driver c $(grep bar_driver /proc/devices | awk '{print $1}')
 sudo chmod 666 /dev/bar_driver
 ```
 
-![GPU1](https://github.com/uestc-cyberlab/gpu_kernel_hijack/blob/main/images/driver.png)
+![GPU1](https://github.com/uestc-cyberlab/gpu_mmio_fuzzing/blob/main/images/driver.png)
 
 
 
@@ -99,7 +99,7 @@ cd ./PoC/Intel Arc A380
 python PoC.py
 ```
 
-![GPU1](https://github.com/uestc-cyberlab/gpu_kernel_hijack/blob/main/images/crash.png)
+![GPU1](https://github.com/uestc-cyberlab/gpu_mmio_fuzzing/blob/main/images/crash.png)
 
 
 
